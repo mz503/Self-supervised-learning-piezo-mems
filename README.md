@@ -4,8 +4,6 @@ This repository contains the dataset, trained models, and implementation used in
 
 **"Self-Supervised Representation of Liquid Loading in Piezoelectric Micromachined Ultrasonic Transducers"**
 
-Submitted to *IEEE Journal of Microelectromechanical Systems (JMEMS) Letters*.
-
 The work demonstrates a self-supervised learning framework for modelling the full frequency-domain response of liquid-loaded PMUT sensors and extracting physics-aware representations from the spectral measurements.
 
 ---
